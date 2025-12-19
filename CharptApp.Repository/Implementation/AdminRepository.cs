@@ -98,5 +98,18 @@ namespace CharptApp
         }
 
         #endregion
+        #region State
+        public async Task<APIResponse> GetState(int countryID)
+        {
+            var queryParameters = new DynamicParameters();
+            queryParameters.Add("@P0", countryID);
+            var result = await _dbhelper.QueryAsyncList<MSTState>(GlobalConstants.GetState,queryParameters);
+            if (result.Data != null)
+            {
+                return new APIResponse { Data = result.Data, Message = "Records found", Status = ResultStatus.Success };
+            }
+            return new APIResponse { Data = null, Message = "Records not found", Status = ResultStatus.NotFound };
+        }
+        #endregion
     }
 }

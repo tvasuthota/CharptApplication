@@ -44,5 +44,11 @@ namespace CharptApp
             }
             return await Task.FromResult(res);
         }
+        #region State
+        public async Task<APIResponse> GetState(int countryID)
+        {
+            return await _adminRepository.GetState(countryID);
+        }
+        #endregion
     }
 }

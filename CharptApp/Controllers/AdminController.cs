@@ -39,5 +39,12 @@ namespace CharptApp.Controllers
             return await _services.GetLoginUser(username, password.Trim());
         }
         #endregion
+        #region State
+        [HttpGet("getstate")]
+        public async Task<APIResponse> GetState(int countryID)
+        {
+            return await _services.GetState(countryID);
+        }
+        #endregion
     }
 }

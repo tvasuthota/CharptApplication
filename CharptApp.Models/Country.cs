@@ -16,4 +16,11 @@ namespace CharptApp
         public DateTime? CreatedOn { get; set; }
         public int CreatedBy { get; set; }
     }
+    public class MSTState
+    {
+        public short StateID { get; set; }
+        public string State { get; set; }
+        public short CountryID { get; set; }
+        public string? Description { get; set; }
+    }
 }

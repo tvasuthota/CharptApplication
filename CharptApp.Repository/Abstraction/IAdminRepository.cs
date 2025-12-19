@@ -16,5 +16,8 @@ namespace CharptApp
         #region UserLogin
         Task<APIResponse> GetLoginUser(string username, string password);
         #endregion
+        #region State
+        Task<APIResponse> GetState(int countryID);
+        #endregion
     }
 }

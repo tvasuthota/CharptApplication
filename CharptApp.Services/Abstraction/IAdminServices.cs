@@ -13,6 +13,9 @@ namespace CharptApp
         Task<APIResponse> GetCountiesByID(int CountryID);
         Task<APIResponse> AddorUpdateCountry(MSTCountry obj);
         #endregion
+        #region State
+        Task<APIResponse> GetState(int countryID);
+        #endregion
         #region UserLogin
         Task<APIResponse> GetLoginUser(string username, string password);
         #endregion

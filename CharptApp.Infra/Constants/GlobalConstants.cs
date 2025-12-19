@@ -27,5 +27,8 @@ namespace CharptApp
         #region Users
         public const string GetLoginUsers = "SELECT UserID,FirstName,UserName,UserEmail,MobileNumber,UserTypeID from Users where (UserName=@P0 OR  MobileNumber=@P0) AND Password=@P1 AND IsActive=1 ";
         #endregion
+        #region State
+        public const string GetState = "SELECT * FROM dbo.MST_State WHERE ISACTIVE=1 AND CountryID=@P0";
+        #endregion
     }
 }
